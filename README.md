@@ -20,8 +20,8 @@
 
 Full Stack Developer with **3+ years of experience** architecting and shipping web applications, cross-platform mobile apps, desktop software, and enterprise ERP systems.
 
-- 🔭 **Currently working at:** **Skynet Labs Tech** — designing and building **AI-powered Identity & Access Governance (IAG)** solutions, including role mining, entitlement analysis, and access recommendations.
-- 🏗️ **Core Focus:** End-to-end product delivery — from database schema design, REST APIs, and granular **RBAC** to responsive **React / React Native** interfaces and **Ubuntu/Linux** server deployments.
+- 🔭 **Currently working at:** **Skynet Labs Tech**, designing and building **AI-powered Identity & Access Governance (IAG)** solutions, including role mining, entitlement analysis, and access recommendations.
+- 🏗️ **Core Focus:** End-to-end product delivery, from database schema design, REST APIs, and granular **RBAC** to responsive **React / React Native** interfaces and **Ubuntu/Linux** server deployments.
 - 🎓 **Education:** B.S. in Computer Science, **National University of Modern Languages (NUML)** (`CGPA: 3.76 / 4.00`).
 - 🏏 **Beyond Code:** University-level sports medalist in Cricket, Football, and Volleyball.
 
@@ -88,7 +88,7 @@ Full Stack Developer with **3+ years of experience** architecting and shipping w
 | **Easy Tracker** | `Mobile App` | Cross-platform installment and payment tracking app for managing customers, dues, and payment history (`React Native`, `TypeScript`, `SQLite`) | [Gumroad](https://aashan5.gumroad.com/l/easytracker) |
 | **Mobile POS** | `Mobile App` | Point-of-sale application for sales, inventory, and billing on mobile devices (`React Native`, `SQLite`) | [Live Preview](https://ash-techs.github.io/mobile-pos/) |
 | **ProAdvisor** | `Mobile App` | Business management app for invoicing, expense tracking, client management, and reporting (`React Native`, `TypeScript`) | [Live Preview](https://ash-techs.github.io/pro-advisor/) |
-| **My Academy** | `Desktop App` | Sports academy management software covering member records, fees, and administration | — |
+| **My Academy** | `Desktop App` | Sports academy management software covering member records, fees, and administration | - |
 | **The Last Light** | `2D Game` | Atmospheric 2D puzzle-platformer built around exploration, environmental mechanics, and survival | [Gumroad](https://aashan5.gumroad.com/l/thelastlight) |
 | **Client Web Platforms** | `Web / E-Commerce` | Responsive corporate, real estate, and e-commerce websites built with `React`, `TypeScript`, and `Tailwind CSS` | [View Showcase](https://ashtech-portfolio.vercel.app/projects) |
 
@@ -124,14 +124,14 @@ Full Stack Developer with **3+ years of experience** architecting and shipping w
 <details>
 <summary><b>View Certifications &amp; Training</b></summary>
 
-- **SIEM Analyst Certificate** — Fortinet Learning
-- **Cybersecurity Certification** — Fortinet
-- **Ivanti Endpoint Manager Certification** — Ivanti
-- **AI Literacy & AI Fundamentals** — IBM Learning
-- **Cybersecurity Fundamentals** — IBM Learning
-- **Penetration Testing Internship** — Hacktify Cyber Security
-- **Gen-AI Internship** — ITSOLERA Pvt Ltd
-- **Data Analytics & Freelancing** — DigiSkills.pk
+- **SIEM Analyst Certificate** - Fortinet Learning
+- **Cybersecurity Certification** - Fortinet
+- **Ivanti Endpoint Manager Certification** - Ivanti
+- **AI Literacy & AI Fundamentals** - IBM Learning
+- **Cybersecurity Fundamentals** - IBM Learning
+- **Penetration Testing Internship** - Hacktify Cyber Security
+- **Gen-AI Internship** - ITSOLERA Pvt Ltd
+- **Data Analytics & Freelancing** - DigiSkills.pk
 
 </details>
 
